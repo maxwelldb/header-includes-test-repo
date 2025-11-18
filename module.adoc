@@ -1,0 +1,4 @@
+= A module
+include::attributes.adoc[]
+
+I'm a module.

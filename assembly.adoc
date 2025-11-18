@@ -1,0 +1,7 @@
+= An assembly title
+include::attributes.adoc[]
+
+I'm an assembly. I include an attribute: {test-attr}.
+
+include::module.adoc[leveloffset+=1]
+
